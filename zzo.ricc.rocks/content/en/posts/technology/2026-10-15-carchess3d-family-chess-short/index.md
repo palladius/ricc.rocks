@@ -4,6 +4,8 @@ date: 2026-10-15T12:31:00+02:00
 draft: false
 status: published
 author: Riccardo
+canonicalURL: "https://medium.com/@palladiusbonton/carchess3d-a-3d-family-chess-game-built-by-gemini-4-argon-while-i-was-in-colmar-1862bd0e0a9f"
+mediumURL: "https://medium.com/@palladiusbonton/carchess3d-a-3d-family-chess-game-built-by-gemini-4-argon-while-i-was-in-colmar-1862bd0e0a9f"
 libraries:
   - mermaid
 featured_image: assets/gallery/family_orbit_poster.jpg
@@ -221,3 +223,7 @@ Two years ago, a custom 3D game starring your own family, with textured meshes, 
 Good technology works in the background and gives you your weekend back.
 
 *Have a great match, from the Carlesso Family!* 🦖👑👸🐉🏎️💜🐧
+
+---
+
+*Also published on [Medium](https://medium.com/@palladiusbonton/carchess3d-a-3d-family-chess-game-built-by-gemini-4-argon-while-i-was-in-colmar-1862bd0e0a9f). Comments and claps welcome there.* ✍️
