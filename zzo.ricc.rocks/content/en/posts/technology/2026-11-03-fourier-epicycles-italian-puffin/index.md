@@ -1,8 +1,10 @@
 ---
 title: "🐧🚴‍♂️🇮🇹 Drawing an Italian Puffin in a Google-Colored Tri-Suit with 2,049 Fourier Epicycles & Lyria 3.5"
 date: 2026-11-03T10:30:00+01:00
-description: "How we combined a 2,049-harmonic Discrete Fourier Transform (DFT), a custom 120 BPM Google Lyria 3.5 progressive electronic & orchestral score, and a post-epicycle Google 4-color laser reveal to draw an aerodynamic Italian Puffin riding a racing bicycle."
-summary: "Inspired by François Beaufort's viral Fourier epicycle showcase, we raised the bar with an Italian twist: a 2,049-circle Discrete Fourier Transform tracing an aerodynamic Italian Puffin on a racing bicycle, synced at 60fps to a 3-Act Google Lyria 3.5 soundtrack, culminating in a Google four-color tri-suit reveal."
+lastmod: 2026-12-21T18:40:00+01:00
+version: "1.1"
+description: "How I used Gemini to combine a 2,049-harmonic Discrete Fourier Transform (DFT), a custom 120 BPM Google Lyria 3.5 track, and a Google 4-color laser reveal to draw an Italian Puffin on a racing bike."
+summary: "Inspired by François Beaufort's Fourier epicycle demo, I tried my own Italian twist: a 2,049-circle Discrete Fourier Transform tracing an Italian Puffin on a racing bicycle, synced at 60fps to a 3-act Google Lyria 3.5 track, finishing with a Google four-color tri-suit reveal."
 draft: false
 enableToc: true
 tocLevels: ["h2", "h3"]
@@ -28,23 +30,25 @@ tags:
     Your browser does not support the HTML5 video tag.
   </video>
   <figcaption style="text-align: center; margin-top: 0.75rem; font-size: 0.95rem; opacity: 0.9;">
-    🎬 <strong>Full 1080p 60fps Slow-Reveal Video (Turn Sound ON 🔊):</strong> <code>2,049</code> spinning Fourier epicycles converge from a single ellipse (<code>M = 2</code>, <code>60.20%</code> error) to sub-pixel precision (<code>M = 2,049</code>, <code>0.12%</code> error), synced to a 120 BPM <strong>Google Lyria 3.5</strong> soundtrack, before the <strong>4 Google Colors</strong> and <strong>Italian Tricolore 🇮🇹</strong> illuminate the Puffin's tri-suit.
+    🎬 Full 1080p 60fps video (turn sound ON 🔊!): <code>2,049</code> spinning Fourier circles go from one sad ellipse (<code>M = 2</code>, <code>60.20%</code> error) to sub-pixel precision (<code>M = 2,049</code>, <code>0.12%</code> error), synced to a 120 BPM Google Lyria 3.5 track before the 4 Google colors and Italian flag 🇮🇹 light up the tri-suit.
     <br/>
-    👉 <a href="/demos/fourier-italian-puffin/" target="_blank" rel="noopener"><strong>Launch the Interactive HTML5 Canvas Studio (Scrub M = 2..2,049 Harmonics Live in Your Browser) ↗</strong></a>
+    👉 <a href="/demos/fourier-italian-puffin/" target="_blank" rel="noopener">Launch the Interactive HTML5 Canvas Studio (scrub M = 2..2,049 live in your browser) ↗</a>
     &nbsp;|&nbsp;
-    💻 <a href="https://github.com/palladius/public-demos-fourier-epicycle-italian-puffin" target="_blank" rel="noopener"><strong>Source Code &amp; Assets on GitHub (<code>palladius/public-demos-fourier-epicycle-italian-puffin</code>) ↗</strong></a>
+    💻 <a href="https://github.com/palladius/public-demos-fourier-epicycle-italian-puffin" target="_blank" rel="noopener">Source code &amp; assets on GitHub (<code>palladius/public-demos-fourier-epicycle-italian-puffin</code>) ↗</a>
   </figcaption>
 </figure>
 
 ---
 
-## 🎯 The Two Prompts Behind This Demo (In All Their Unedited Glory)
+## 🎯 The two prompts behind this demo (typos and all!)
 
-Recently, my colleague **François Beaufort (`@fofrAI`)** shared a viral showcase ([x.com/fofrAI/status/2110045963951956250](https://x.com/fofrAI/status/2110045963951956250)) demonstrating how **Gemini** can bridge pure mathematics, high-precision Python & HTML5 code generation, and multimodal synthesis from a single prompt.
+A few days ago my colleague François Beaufort (`@fofrAI`) shared a super cool Fourier epicycle demo ([x.com/fofrAI/status/2110045963951956250](https://x.com/fofrAI/status/2110045963951956250)) built with Gemini. It mixed Python math (not Ruby, I know!), HTML5 rendering, and generated music from one short prompt. Pretty wild stuff!
 
-Instead of taking Simon Willison's classic *"Pelican on a Bicycle"* benchmark at face value, I decided to raise the bar with an **Italian Twist**. Here are the exact, unedited prompts I gave the agent—complete with bilingual Italian/English flow and typos—split into the two phases of the workflow:
+You've probably seen Simon Willison's classic "Pelican on a Bicycle" benchmark around, right? Well, I wanted to give it my own Italian twist: a puffin on a road bike wearing a Google-colored tri-suit 🐧🚴‍♂️🇮🇹 (yes, my wife called me "Puffin", mystery solved! And very subtle, I know!). Also, the YouTube video I made yesterday came out super grainy, so I put the crisp 1080p MP4 right at the top here. Turn your sound on 🔊!
 
-### 1️⃣ Part 1 — The Prompt *"To Get the Job Done"* (Multimodal Generation + 2,049-Circle Fourier Math + Lyria 3.5 Audio Sync)
+I promised I'd paste the exact prompts I typed into the agent, typos and all :) I split them in two parts: first to actually build the thing, then to wrap it into this blog post and a public GitHub repo.
+
+### Part 1: The prompt to get the job done (math, video, and Lyria 3.5 audio)
 
 ```text
 Make a slow-reveal Fourier epicycle video of an Italian Puffin in a tri-suit riding a bycicle, make the video in the style of the attached reference image, add a cinematic soundtrack using Lyria 3.5 and sync the music. The colors of the trisuit should appear after the epicycles are done, and remind of the four Google colors.
@@ -52,38 +56,41 @@ Make a slow-reveal Fourier epicycle video of an Italian Puffin in a tri-suit rid
 You can use https://x.com/fofrAI/status/2110045963951956250 for inspiration. Create a folder and add artifacts to that folder togethe rwith what you do and all -> I'll use this for a demo / article to show how powerful Gemini is.
 ```
 
-### 2️⃣ Part 2 — The Prompt *"To Write This Article & Generate the Public GitHub Repo"*
+### Part 2: The prompt to write this post and build the public repo
+
+*(Note: this was [originally pasted in Italian](https://github.com/palladius/public-demos-fourier-epicycle-italian-puffin/blob/main/README.md#L32-L43), translated to English here.)*
 
 ```text
-Metti l'articolo in ricc.rocks con il video finale in cima :)
-ricc.rocks supporta mp4 o solo gif? Aiutami. il video su YT che ho creato uier e' sgranatissimo, low q
+Put the article in ricc.rocks with the final video at the top :)
+Does ricc.rocks support mp4 or only gif? Help me out. The YT video I made yesterday is super grainy, low q.
 
-puoi creare un demo GH repo pubblico tipo: public-demos-fourier-epicycle-italian-puffin/ ? dove travasi quel codice in/out ma non article e un readme che punti all'articolo?
+Can you create a public demo GH repo like: public-demos-fourier-epicycle-italian-puffin/ where you pour the code in/out (but not the article) plus a README pointing to the article?
 
-il prompt che ti ho dato va messo nella sua gloria nel readme e nell'articolo: in due parti:
-1. necessario to get job done
-2. necessario per scrivere <>quetso articolo e generare <>questo GH repo
+The prompt I gave you needs to go in all its glory in the README and the article, in two parts:
+1. needed to get the job done
+2. needed to write this article and generate this GH repo
 ```
 
-> 📦 **Explore the full open-source code, DFT coefficients, and assets:**
-> 👉 **[github.com/palladius/public-demos-fourier-epicycle-italian-puffin](https://github.com/palladius/public-demos-fourier-epicycle-italian-puffin)**
+If you just want to jump straight into the code, DFT coefficients, and assets, grab the repo here: [github.com/palladius/public-demos-fourier-epicycle-italian-puffin](https://github.com/palladius/public-demos-fourier-epicycle-italian-puffin) 📦
 
 ---
 
-## 🐧🚴‍♂️🇮🇹 What the Agent Built From Part 1
+## 🐧🚴‍♂️🇮🇹 What the agent actually built from Part 1
 
-1. **Subject**: An aerodynamic **Italian Puffin (*Pulcinella di mare*)** wearing an `"ITALIA" 🇮🇹` aero cycling helmet and a geometric triathlon **tri-suit** riding a road racing bicycle.
-2. **Mathematical Engine**: A true **2,049-harmonic Discrete Fourier Transform (DFT)** ($k \in [-1024, +1024]$) tracing the entire closed complex curve tip-to-tail, with live L2 approximation error dropping from **`60.20%` (`M = 2` circles)** down to **`0.12%` (`M = 2,049` circles)**, complete with a **4.5× Tip Harmonic Microscope Loupe**.
-3. **Post-Epicycle Color Choreography**: Strictly monochrome blueprint during the epicycle convergence (`t = 0.0s → 19.6s`), followed by a sequential laser-wavefront reveal of the **Four Google Colors** across the tri-suit panels (`#4285F4` Blue, `#EA4335` Red, `#FBBC05` Yellow, `#34A853` Green) and the **Italian Tricolore (`🇮🇹`)** accents (`t = 20.0s → 30.77s`).
-4. **Cinematic Audio Synchronization**: A custom 3-Act, 120 BPM instrumental progressive electronic & orchestral soundtrack generated by **Google Lyria 3.5**, decomposed at 60 Hz into RMS, sub-bass (`< 260 Hz`), and high-frequency onset envelopes to drive the harmonic transitions and visual pulse.
+Honestly, I was pretty surprised how cleanly all the pieces came together from that first prompt:
+
+- An aerodynamic Italian puffin (*Pulcinella di mare*, if you want the proper Italian name!) riding a road racing bike, rocking an `"ITALIA"` 🇮🇹 aero helmet and a geometric triathlon tri-suit.
+- A real 2,049-harmonic Discrete Fourier Transform (DFT) over $k \in [-1024, +1024]$ tracing the entire closed curve tip-to-tail. The L2 error starts at a goofy `60.20%` (`M = 2` circles) and drops all the way down to `0.12%` (`M = 2,049`), with a handy 4.5x microscope loupe zoomed right onto the drawing tip.
+- Strict monochrome blueprint while the circles are spinning (`t = 0.0s` to `19.6s`). No color spoilers! Once it finishes (`t = 20.0s` to `30.77s`), four laser sweeps light up the tri-suit in Google's four colors (`#4285F4` Blue, `#EA4335` Red, `#FBBC05` Yellow, `#34A853` Green) plus the Italian tricolore 🇮🇹.
+- A custom 3-act, 120 BPM instrumental track from Google Lyria 3.5 🎶. The renderer slices the audio at 60 Hz into RMS loudness, sub-bass (`< 260 Hz`), and high-frequency onsets so the visual pulse actually rides the beat.
 
 ![Reference Blueprint Illustration of the Italian Puffin in a Google-Colored Tri-Suit](/en/posts/technology/2026-11-03-fourier-epicycles-italian-puffin/images/reference_italian_puffin_trisuit.png)
 
 ---
 
-## 🧮 How the Math Works: 2,049 Spinning Circles
+## 🧮 How the math works (2,049 spinning circles!)
 
-Any closed 2D contour sampled at $N = 2049$ uniform arc-length points (centered on its exact geometric centroid so the $k = 0$ DC offset vanishes) can be represented as a discrete complex signal:
+Don't worry, the math here is actually pretty clean (and super satisfying if you like complex numbers :) ). Take any closed 2D outline and sample it at $N = 2049$ evenly spaced points around its arc length. Center it on its geometric centroid so the $k = 0$ DC offset vanishes, and you've got a discrete complex signal:
 
 <div class="math-block">
 $$
@@ -91,7 +98,7 @@ z_n = x_n + i\,y_n, \quad n \in \{0, 1, \dots, N - 1\}
 $$
 </div>
 
-Using the **Discrete Fourier Transform (DFT)** across symmetric frequencies $k \in [-1024, +1024]$, we compute each complex harmonic coefficient $X_k$:
+Now run a Discrete Fourier Transform across symmetric frequencies $k \in [-1024, +1024]$ to get each complex harmonic $X_k$:
 
 <div class="math-block">
 $$
@@ -99,12 +106,9 @@ X_k = \frac{1}{N} \sum_{n=0}^{N-1} z_n \, e^{-i \frac{2\pi}{N} k n} = A_k \, e^{
 $$
 </div>
 
-where:
-- $A_k = |X_k|$ is the **radius** of the $k$-th epicycle circle,
-- $\varphi_k = \arg(X_k)$ is its **initial phase angle**, and
-- $k$ is the **angular velocity** (in revolutions per cycle, spinning counterclockwise for $k > 0$ and clockwise for $k < 0$).
+That's literally your whole circle recipe: $A_k = |X_k|$ is the circle's radius, $\varphi_k = \arg(X_k)$ is its starting angle, and $k$ is how fast it spins per cycle (counterclockwise if $k > 0$, clockwise if $k < 0$).
 
-Sorting all $2049$ harmonics by descending amplitude ($A_{k_1} \ge A_{k_2} \ge \dots \ge A_{k_{2049}}$) allows us to reconstruct a partial contour $z_M(t)$ using only the top $M$ circles:
+Sort all 2,049 harmonics from biggest radius to smallest ($A_{k_1} \ge A_{k_2} \ge \dots \ge A_{k_{2049}}$). Now you can draw a partial approximation $z_M(t)$ using just the top $M$ circles:
 
 <div class="math-block">
 $$
@@ -112,7 +116,7 @@ z_M(t) = \sum_{m=1}^{M} X_{k_m} \, e^{i \, 2\pi k_m t}, \quad t \in [0, 1)
 $$
 </div>
 
-By **Parseval's Theorem**, the relative $L_2$ reconstruction error at harmonic truncation $M$ is simply the energy fraction residing in the unrendered tail harmonics $m > M$:
+And here's my favorite bit (shoutout to Parseval's Theorem!): the relative $L_2$ error when you stop at $M$ circles is just the leftover energy sitting in the tail harmonics $m > M$ that you haven't drawn yet:
 
 <div class="math-block">
 $$
@@ -120,47 +124,51 @@ $$
 $$
 </div>
 
-### Convergence Table Across the Slow-Reveal
+### How fast does it converge?
 
 | Harmonic Tier (`M` Circles) | Video Timestamp (`t`) | Relative L2 Error | Visual Milestone |
 | ---: | :---: | ---: | :--- |
-| **`2` circles** | `0.0s` | `60.20%` | Single elliptical orbit |
-| **`5` circles** | `2.8s` | `46.29%` | Cosmic figure-eight loop |
-| **`16` circles** | `6.0s` | `31.12%` | Front & rear wheel lobes separate from torso |
-| **`50` circles** | `9.5s` | `14.16%` | Bicycle frame & hunched Puffin silhouette emerge |
-| **`165` circles** | `13.0s` | `2.35%` | Helmet, iconic beak, handlebars & spokes lock in |
-| **`580` circles** | `16.0s` | `0.33%` | Tri-suit geometric panel seams & crankset sharpen |
-| **`2,049` circles** | `19.6s` | `0.12%` | Sub-pixel convergence across all 2,049 harmonics |
+| `2` circles | `0.0s` | `60.20%` | Single elliptical orbit |
+| `5` circles | `2.8s` | `46.29%` | Cosmic figure-eight loop |
+| `16` circles | `6.0s` | `31.12%` | Front & rear wheel lobes separate from torso |
+| `50` circles | `9.5s` | `14.16%` | Bicycle frame & hunched puffin silhouette emerge |
+| `165` circles | `13.0s` | `2.35%` | Helmet, beak, handlebars & spokes lock in |
+| `580` circles | `16.0s` | `0.33%` | Tri-suit panel seams & crankset sharpen |
+| `2,049` circles | `19.6s` | `0.12%` | Sub-pixel convergence across all 2,049 harmonics |
 
 ---
 
-## 🖼️ The 4 Visual Stages of the Slow-Reveal
+## 🖼️ The 4 stages of the reveal
 
-### Stage 1 — Act I: Coarse Harmonics (`M = 5` Circles, `46.29%` Error)
-At `t = 2.8s`, only the 5 largest Fourier epicycles are active, tracing a sweeping figure-eight orbit while the **4.5× Tip Harmonic Microscope** in the top-right corner magnifies the tip vector chain:
+### Stage 1: Coarse harmonics (`M = 5` circles, `46.29%` error)
+
+At `t = 2.8s`, you're only looking at the 5 biggest circles tracing a wobbly figure-eight. Check the top-right corner though: that 4.5x microscope zooms straight into the tip so you can watch the tiny vector chain spinning.
 
 ![Stage 1: Act I Coarse Epicycles (M = 5 Circles)](/en/posts/technology/2026-11-03-fourier-epicycles-italian-puffin/images/stage1_coarse_circles.png)
 
-### Stage 2 — Act II: Mid-Harmonic Acceleration (`M = 43` Circles, `16.57%` Error)
-By `t = 8.5s`, as the 120 BPM Juno-60 synth arpeggio kicks in, `43` spinning circles carve out both bicycle wheels, the frame triangle, and the aerodynamic posture of the Puffin:
+### Stage 2: Mid-harmonic speedup (`M = 43` circles, `16.57%` error)
+
+By `t = 8.5s`, the 120 BPM Juno-60 arpeggio kicks in and `43` circles are already enough to spot both wheels, the frame triangle, and our puffin tucked into aero mode 🚴‍♂️.
 
 ![Stage 2: Act II Mid-Harmonic Convergence (M = 43 Circles)](/en/posts/technology/2026-11-03-fourier-epicycles-italian-puffin/images/stage2_mid_circles.png)
 
-### Stage 3 — Act II Climax: Full `2,049`-Circle Lock & Stealth Monochrome Blueprint (`0.12%` Error)
-At `t = 19.6s`, all `2,049` harmonics lock in at `0.12%` L2 error, revealing the crisp monochrome vector blueprint of the Puffin and racing bike—still strictly devoid of color:
+### Stage 3: All 2,049 circles locked in (`0.12%` error)
+
+At `t = 19.6s`, all `2,049` harmonics lock in at `0.12%` error. The whole puffin and racing bike are crisp and done. Still 100% black and white! No color cheating yet :)
 
 ![Stage 3: Full 2,049 Harmonics & Monochrome Blueprint Lock](/en/posts/technology/2026-11-03-fourier-epicycles-italian-puffin/images/stage3_full_2049_epicycles_mono.png)
 
-### Stage 4 — Act III Finale: Post-Epicycle Google 4-Color Tri-Suit & `"ITALIA" 🇮🇹` Reveal
-Only **after** the epicycle convergence completes (`t > 20.0s`), four laser wavefronts sweep across the Puffin's tri-suit synchronized to the orchestral brass fanfare, illuminating **Google Blue (`#4285F4`)**, **Google Red (`#EA4335`)**, **Google Yellow (`#FBBC05`)**, and **Google Green (`#34A853`)**, followed by the **Italian Tricolore (`🇮🇹`)** helmet flag and striped Puffin beak:
+### Stage 4: The Google 4-color tri-suit & `"ITALIA"` 🇮🇹 payoff
+
+Now the fun part! Right after the circles finish (`t > 20.0s`), the brass hits and four laser waves sweep across the suit: Google Blue (`#4285F4`), Red (`#EA4335`), Yellow (`#FBBC05`), and Green (`#34A853`), finishing with the `"ITALIA"` 🇮🇹 helmet flag and that striped puffin beak.
 
 ![Stage 4: Post-Epicycle Google 4-Color Tri-Suit & ITALIA Reveal](/en/posts/technology/2026-11-03-fourier-epicycles-italian-puffin/images/stage4_google_trisuit_color_reveal.png)
 
 ---
 
-## 🎵 3-Act Musical Synchronization with Google Lyria 3.5
+## 🎵 Syncing 3 acts of music with Google Lyria 3.5
 
-We prompted **Google Lyria 3.5** for a 120 BPM instrumental score structured in three acts matching our visual storyboard:
+I asked Google Lyria 3.5 for a 120 BPM instrumental track split into three acts so the music actually follows what's happening on screen (give it a quick listen below 🎧):
 
 <figure style="text-align: center; margin: 1.2rem auto;">
   <audio controls preload="metadata" style="width: 100%; max-width: 640px;">
@@ -168,19 +176,19 @@ We prompted **Google Lyria 3.5** for a 120 BPM instrumental score structured in 
     Your browser does not support the audio element.
   </audio>
   <figcaption style="font-size: 0.9rem; opacity: 0.85; margin-top: 0.4rem;">
-    🎧 <strong>Standalone 30.77s Google Lyria 3.5 Instrumental Score</strong> (120 BPM, 3-Act Progressive Electronic &amp; Orchestral Brass Finale)
+    🎧 Standalone 30.77s Google Lyria 3.5 instrumental track (120 BPM, 3 acts)
   </figcaption>
 </figure>
 
-- **Act I (`0.0s – 8.0s`, RMS `0.11 → 0.16`)**: *Clockwork Kalimba & Orchestral Harp Plucks* — Delicate, mechanical arpeggios accompany the coarse low-harmonic circles (`M = 2 → 36`).
-- **Act II (`8.0s – 19.6s`, RMS `0.25 → 0.71`)**: *Driving Juno-60 16th-Note Arpeggios & Rising Strings* — Harmonic density accelerates from `M = 50` to `M = 2,049` circles, peaking at `t = 19.5s` (`RMS = 0.709`) right as the 2,049th circle closes the contour and the monochrome stealth wireframe locks in.
-- **Act III (`19.6s – 30.77s`, RMS `0.40 → 0.69`)**: *Triumphant Brass Fanfare & Synthwave Supersaw Finale* — After the epicycles finish, a laser wavefront sweeps across the Puffin's stealth tri-suit, sequentially illuminating the **Four Google Colors**:
-  1. 🔵 **Google Blue (`#4285F4`)** (`t = 20.0s`) — Shoulder & aero sleeve panel
-  2. 🔴 **Google Red (`#EA4335`)** (`t = 21.1s`) — Core torso & upper thigh panel
-  3. 🟡 **Google Yellow (`#FBBC05`)** (`t = 22.2s`) — Diagonal chest wedge & trim
-  4. 🟢 **Google Green (`#34A853`)** (`t = 23.3s`) — Rear hip & compression shorts panel
-  5. 🇮🇹 **Italian Tricolore & Puffin Beak Accents** (`t = 24.4s`) — The `"ITALIA"` helmet flag, striped Puffin beak, and cycling shoes bloom into full color!
+Here's how the three acts line up with the video:
 
----
+- Act I (`0.0s` to `8.0s`, RMS `0.11` to `0.16`): kalimba and harp plucks keeping it gentle while the big slow circles (`M = 2` to `36`) get going.
+- Act II (`8.0s` to `19.6s`, RMS `0.25` to `0.71`): 16th-note Juno-60 arpeggios and rising strings as we ramp from `M = 50` up to `M = 2,049`. Loudness peaks right at `t = 19.5s` (`RMS = 0.709`), just as the last circle closes the monochrome wireframe!
+- Act III (`19.6s` to `30.77s`, RMS `0.40` to `0.69`): brass fanfare and synthwave leads while the color sweeps paint the suit one panel at a time:
+  1. 🔵 `t = 20.0s`: Google Blue (`#4285F4`) hits the shoulder and aero sleeve.
+  2. 🔴 `t = 21.1s`: Google Red (`#EA4335`) fills the torso and upper thigh.
+  3. 🟡 `t = 22.2s`: Google Yellow (`#FBBC05`) lights up the diagonal chest wedge and trim.
+  4. 🟢 `t = 23.3s`: Google Green (`#34A853`) covers the rear hip and compression shorts.
+  5. 🇮🇹 `t = 24.4s`: the `"ITALIA"` helmet flag, striped beak, and cycling shoes pop into full color!
 
-👉 **[Open the Full-Screen Interactive HTML5 Canvas Fourier Studio (`/demos/fourier-italian-puffin/`)](/demos/fourier-italian-puffin/)** or clone the **[GitHub Repository (`palladius/public-demos-fourier-epicycle-italian-puffin`)](https://github.com/palladius/public-demos-fourier-epicycle-italian-puffin)** to run and customize the renderer yourself!
+Go play with the [interactive HTML5 Canvas Fourier Studio](/demos/fourier-italian-puffin/) right in your browser (you can scrub `M` from `2` all the way to `2,049` circles yourself!), or clone [palladius/public-demos-fourier-epicycle-italian-puffin](https://github.com/palladius/public-demos-fourier-epicycle-italian-puffin) on GitHub and draw your own weird bird on a bike! :)

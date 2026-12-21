@@ -5,6 +5,12 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [0.5.15] - 2026-12-21
+
+### 📝 De-slop & Carlessian Voice Rewrite for Fourier Italian Puffin Post (`v1.1`) (by Gemini/Antigravity)
+- ✍️ Updated `zzo.ricc.rocks/content/en/posts/technology/2026-11-03-fourier-epicycles-italian-puffin/index.md` to `version: "1.1"`: removed AI-generated bold-bullet spam, em-dash crutches, and promotional fluff while restoring Riccardo's conversational voice, personal touches ("Puffin" nickname, Ruby wink), and translated Part 2 prompt with a direct link to the original Italian prompt on GitHub.
+- 📊 Preserved all 4 KaTeX equations, exact DFT metrics (`M = 2..2,049`, `60.20% -> 0.12%`), `<video>`/`<audio>` embeds, convergence table, and interactive studio / GitHub links.
+
 ## [0.5.14] - 2026-11-16
 
 ### ⚡👀 Fix Busuanzi `...` Counter via First-Party Netlify Function Proxy (by Gemini/Antigravity)
