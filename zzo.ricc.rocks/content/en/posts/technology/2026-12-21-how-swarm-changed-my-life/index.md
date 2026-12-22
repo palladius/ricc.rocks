@@ -5,9 +5,9 @@ Title: "Bee-have! Why Adversarial /swarm Loops Changed My Game"
 Description: "Why I love /swarm in Google Antigravity: GAN-style Italian Umarell adversarial loops across 60 board posts, a 39-second Dragonlance RPG icon fan-out, and where Magic: The Gathering taste still beats AI critics."
 Summary: "Forget babysitting ten Git worktree tabs. The real power of /swarm in Google Antigravity is wiring up GAN-style Maker-versus-Critic auto-loops, proven live on my Dragonlance 3D RPG while I play piano and sip espresso."
 Date: 2026-12-21T18:45:00+01:00
-PublishDate: "2026-12-28"
+PublishDate: "2026-12-22"
 Draft: false
-Status: wip
+Status: done
 Authorship: "ai-gen"
 GunningFog: "11.65"
 SlopScore: "23.56"
