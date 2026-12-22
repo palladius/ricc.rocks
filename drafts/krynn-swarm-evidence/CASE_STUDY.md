@@ -72,21 +72,30 @@ flowchart LR
 
 ## 3. The Adversarial & Self-Critique Loops (The Gold for the Article)
 
-### A. Inside the 09:05 AM 8-Icon Run (Built-in Vision Self-Critique)
+### A. Inside the 8-Icon Run — Autonomous AI Self-Critique vs. Human-in-the-Loop Domain Taste
 
-Each `image-generator` subagent automatically inspects its generated image with vision against the brief rubric:
-1. `1:1` square aspect ratio
-2. Classic Baldur's Gate / Diablo II dark-fantasy oil-painting brushwork
-3. Centered subject on a dark obsidian/charcoal backdrop
-4. **Zero text, zero letters, zero baked-in UI borders**
-5. Exact semantic match to the spell/item description
+This run produced a textbook real-world contrast between **what an AI critic catches on its own** and **where a Human-in-the-Loop (HITL) with domain intuition is still irreplaceable**:
 
-- **Pass rate**: **7 of 8** passed Round 1 (`87.5%`). **1 of 8** (`Necrotic Ray Icon Artist`) caught a real visual defect on Round 1 and self-regenerated `v2` without any human intervention:
-  - **Defect caught in v1 (`13s`)**: The model painted a spectral skull firing **two separate green beams** (one out of its eye socket and one out of its jaw). The subagent's own inspection log reads:
+#### 1. Autonomous AI Self-Critique (`Necrotic Ray` — 0 Human Clicks)
+Each `image-generator` subagent automatically inspects its output with vision against the brief rubric (`1:1` square, Baldur's Gate / Diablo II oil-painting style, centered subject, dark obsidian backdrop, **zero text / zero UI borders**, semantic match).
+- **7 of 8** passed Round 1 (`14s–25s`).
+- **1 of 8 (`Necrotic Ray Icon Artist`, `38s`)** caught its own defect on Round 1 (`13s`) and self-regenerated `v2` (`+25s`) with zero human input:
+  - **Defect caught in v1**: The spectral skull fired **two separate green beams** (one from its eye socket and one from its jaw). The subagent's own log reads:
     > *"The spectral bone skull and emerald-green flames match the necromancy brief, though closer inspection reveals a **dual-beam emission instead of a single concentrated ray**."*
-  - **Autonomous fix in v2 (`38s`, `+25s`)**: The agent discarded `v1` and regenerated `necrotic_ray_icon_v2`, producing a single piercing emerald-green necrotic ray from the skull's jaw on pitch black.
+  - **Fix in v2**: Discarded `v1` and regenerated a single piercing emerald-green ray from the skull's jaw.
 
-![Necrotic Ray Self-Critique Before vs After](./krynn-critic-before-after.png)
+![Necrotic Ray AI Self-Critique Before vs After](./krynn-critic-before-after.png)
+
+#### 2. Human-in-the-Loop Domain Critique (`Chain Lightning` — *Magic: The Gathering* Intuition)
+When reviewing the final contact sheet, Riccardo immediately spotted a **semantic** bug that the AI subagent missed:
+- **Why AI passed v1 (`18s`)**: Visually, `v1` nailed every prompt checkbox — oil painting, dark storm clouds, electric blue-and-white arcs, zero text, centered orb.
+- **Why Human rejected v1**: Drawing on *Magic: The Gathering* and AD&D intuition, Riccardo called it out in one sentence:
+  > *"Il chain lightning sembra sbagliato — dovrebbe essere una catena: io sparo a te, tu a un terzo, il terzo rimbalza!"*
+- **Fix in v2**: Re-briefed `Chain Lightning v2 Icon Artist` explicitly against a radial starburst and requested a sequential 3-target bounce. In **18s**, it produced a bolt striking a dark knight → chaining up to a horned demon → bouncing down to a third beast!
+
+![Chain Lightning Human-in-the-Loop Before vs After](./krynn-hitl-chain-lightning.png)
+
+> **Takeaway for the Article**: **AI self-critique** excels at catching *structural/brief violations* (wrong beam count, clipped text, bad framing, camera far-plane clipping). **Human-in-the-Loop critique** excels at *domain taste and lived game feel* (knowing instinctively from *Magic: The Gathering* that Chain Lightning is a hop-chain, not a symmetrical orb). Together, 6/8 icons shipped in Round 1, 1/8 was saved autonomously by AI self-critique, and 1/8 was elevated by a 1-sentence human intervention!
 
 ### B. Inside the Same Session's True `/swarm` Sprint #1 ("Umarell Bolognesi" Council)
 
